@@ -1,0 +1,298 @@
+body{
+  background-color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #111111;
+  margin: 0px;
+}
+a{
+  color: #000000;
+}
+header{
+  background-color: #cccccc;
+  text-align: center;
+  padding: 15px;
+}
+h1{
+  font-size: 26px;
+}
+h2{
+  text-align: center;
+}
+main{
+  margin: 20px;
+}
+img{
+  width: 100%;
+  border-color: #ffffff;
+  border-radius: 25px;
+  border-style: solid;
+  border-width: 2px;
+}
+figure{
+  margin: 0px;
+  text-align: center;
+}
+li{
+  list-style-position: inside;
+}
+
+
+#logo{
+  width: 90px;
+  height: 60px;
+  border-width: 0px;
+}
+.icone{
+  width: 90px;
+  height: 90px;
+  border-width: 0px;
+}
+.item{
+  background-color: #eeeeee;
+  border-color: #dddddd;
+  border-style: solid;
+  border-width: 2px;
+  text-align: center;
+  padding: 15px;
+  margin-top: 15px;
+}
+.card{
+  background-color: #eeeeee;
+  border-color: #dddddd;
+  border-style: solid;
+  border-width: 2px;
+  padding: 15px;
+  margin-top: 20px;
+}
+.navegacao{
+  text-align: center;
+  margin-top: 30px;
+}
+.btn{
+  background-color: #555555;
+  color: #ffffff;
+  padding: 10px;
+  margin: 5px;
+}
+.formulario{
+  background-color: #eeeeee;
+  border-color: #dddddd;
+  border-style: solid;
+  border-width: 2px;
+  padding: 20px;
+}
+.campo{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.cor{
+  width: 60px;
+  height: 60px;
+  border-color: #999999;
+  border-style: solid;
+  border-width: 2px;
+  margin-top: 10px;
+}
+.cinza{
+  background-color: #cccccc;
+}
+.preto{
+  background-color: #000000;
+}
+footer{
+  background-color: #cccccc;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+.rede{
+  width: 30px;
+  height: 30px;
+  border-width: 0px;
+  margin: 5px;
+}
+
+main{ margin: 20px auto; padding: 0 20px; text-align: center; }
+main p{ max-width: 900px; margin-left: auto; margin-right: auto; text-align: justify; }
+main h2, main h3{ text-align: center; }
+main img{ max-width: 100%; height: auto; display: block; margin: 0 auto; }
+main figure{ margin: 20px auto; }
+.item{ display: inline-block; vertical-align: top; }
+form{ margin: 0 auto; }
+footer{ text-align: center; }
+.card{ display: inline-block; vertical-align: top; text-align: left; margin: 10px auto; max-width: 600px; width: 100%; }
+.card h3{ text-align: center; }
+#climas > div{ text-align: center; }
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        margin: 10px;
+        padding: 0 10px;
+    }
+
+    .card {
+        display: block;
+        width: auto;
+        max-width: 100%;
+        margin: 15px 0;
+    }
+
+    .item {
+        display: block;
+        width: auto;
+        margin: 15px 0;
+    }
+
+    .navegacao {
+        margin-top: 20px;
+    }
+
+    .btn {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .formulario {
+        padding: 15px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    figure {
+        margin: 15px auto;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    #logo {
+        width: 65px;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    h3 {
+        font-size: 17px;
+    }
+
+    main {
+        margin: 5px;
+        padding: 0 5px;
+    }
+
+    main p {
+        text-align: justify;
+    }
+
+    .card,
+    .item {
+        display: block;
+        width: auto;
+        max-width: 100%;
+        padding: 10px;
+        margin: 12px 0;
+    }
+
+    .navegacao {
+        margin-top: 15px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 10px;
+        margin: 4px;
+    }
+
+    .formulario {
+        padding: 10px;
+    }
+
+    .campo {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .icone {
+        width: 65px;
+        height: 65px;
+    }
+
+    .cor {
+        width: 45px;
+        height: 45px;
+    }
+
+    .rede {
+        width: 25px;
+        height: 25px;
+    }
+
+    footer {
+        padding: 10px;
+        margin-top: 20px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+footer #logo{ width: 70px; height: auto; }
+
+#redes-sociais img, #instagram img{ width: auto; max-width: 450px; width: 100%; }
+@media (max-width: 480px){ footer #logo{ width: 55px; } }
+
+.img-desafios{ width: 100%; max-width: 300px; }
+
+.formulario{ max-width: 400px; margin: 0 auto; background-color: #d9d9d9; text-align: left; }
+.formulario .campo p{ margin: 0 0 8px 15px; text-align: left; font-size: 14px; }
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="tel"],
+.formulario input[type="number"]{
+  width: 100%; height: 45px; box-sizing: border-box; padding: 0 10px;
+  border: 1px solid #999999; background-color: #ffffff; font-size: 15px;
+}
+.formulario .linha{ display: flex; gap: 10px; }
+.formulario .data input{ flex: 1; text-align: center; height: 42px; }
+.formulario .linha .campo{ margin-top: 10px; }
+.formulario .escola{ flex: 3; }
+.formulario .ano-letivo{ flex: 1; }
+.formulario .ano-letivo p{ margin-left: 5px; }
+.formulario .btn-criar{
+  display: block; margin: 15px auto 0; width: 60%; padding: 6px;
+  background-color: #ffffff; color: #111111; border: 1px solid #999999; font-size: 24px; cursor: pointer;
+}
