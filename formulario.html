@@ -1,0 +1,49 @@
+<!--Feito por Matheus Dias, Alefner, Arthu e Baldonado-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulário | Instituto Geofísica e Foco</title>
+<link rel="stylesheet" type="text/css" href="css/estilo.css">
+</head>
+<body>
+<header>
+  <div><img id="logo" src="img/logo_cabecalho.png" alt="Logo Instituto Geofísica e Foco"></div>
+  <h1>Instituto Geofísica e Foco</h1>
+  <nav><a href="index.html">Home</a> | <a href="formulario.html">Formulário</a> | <a href="sobre.html">Sobre</a></nav>
+</header>
+<main>
+<div id="formulario">
+
+  <h2>Formulário de Cadastro</h2>
+  <form action="index.html" class="formulario">
+    <div class="campo"><p>Primeiro Nome</p><input type="text" id="nome" name="nome" required></div>
+    <div class="campo"><p>Segundo Nome</p><input type="text" id="sobrenome" name="sobrenome" required></div>
+    <div class="campo"><p>Email</p><input type="email" id="email" name="email" required></div>
+    <div class="campo"><p>Celular</p><input type="tel" id="celular" name="celular" required></div>
+    <div class="campo"><p>Data de nascimento</p>
+      <div class="linha data">
+        <input type="number" name="dia" placeholder="Dia" min="1" max="31" required>
+        <input type="number" name="mes" placeholder="Mês" min="1" max="12" required>
+        <input type="number" name="ano_nasc" placeholder="Ano" min="1900" max="2026" required>
+      </div>
+    </div>
+    <div class="linha">
+      <div class="campo escola"><p>Escola</p><input type="text" id="escola" name="escola" required></div>
+      <div class="campo ano-letivo"><p>Ano letivo</p><input type="text" id="ano" name="ano" required></div>
+    </div>
+    <input type="submit" value="Criar" class="btn btn-criar">
+  </form>
+</div>
+</main>
+<footer>
+  <div><img id="logo" src="img/logo_rodape.png" alt="Logo"></div>
+  <p>&copy; 2026 Instituto Geofísica e Foco | Todos os direitos reservados</p>
+  <div>
+    <a href="index.html#redes-sociais"><img class="rede" src="img/facebook.png" alt="Facebook"></a>
+    <a href="index.html#instagram"><img class="rede" src="img/instagram.png" alt="Instagram"></a>
+  </div>
+</footer>
+</body>
+</html>
